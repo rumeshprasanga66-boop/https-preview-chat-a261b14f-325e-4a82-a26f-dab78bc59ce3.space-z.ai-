@@ -1,5 +1,10 @@
-# https-preview-chat-a261b14f-325e-4a82-a26f-dab78bc59ce3.space-z.ai-
+# Project notes
 
-Experimental placeholder repository. No code has been published here yet.
+This repository is a placeholder for an idea or experiment. No code has been published here yet.
 
-Main work: https://github.com/rumeshprasanga66-boop
+Main work and active projects: https://github.com/rumeshprasanga66-boop
+---
+
+**Rumesh** â€” Full-Stack & AI Engineer, Timisoara, Romania.
+GitHub: https://github.com/rumeshprasanga66-boop
+Email: rumeshprasanga66@gmail.com
